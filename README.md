@@ -278,9 +278,3 @@ Eligible orders can be cancelled, with inventory restored according to the busin
 * API validation
 * Automated testing
 * Swagger API documentation
-
-## 👨‍💻 Author
-
-**Praveen Kumar S**
-
-Java Developer | Spring Boot | Backend Development
